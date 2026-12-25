@@ -48,13 +48,14 @@
 | EM-27 | **Location is country only, from the browser's time zone** | Apps Script can't see where a request comes from. State and city would need a Vercel Function, which can be added later | 9.3, TR-25 |
 | EM-28 | **Added: time on page and scroll depth (`leave`). Events with no visit number keep only the hour** | The first shows whether people read a page. The second stops an unknown word being matched to a visit by its time | 9.2 |
 | EM-29 | **The feedback question (FR-21) is live on localhost** | "Did this answer your question?" appears under filtered results. "Answered" depends on it | FR-21 |
+| EM-30 | **Live on Vercel, with all 52 foods** | Gem's decision, December 25, 2026. The site is at https://food-label-atlas-atlas.vercel.app, built by Vercel from the public GitHub repo. The Google Sheet is connected, and a test visit from the live site reached it. Closes the 10 or 52 foods question in EM-22 | 10, 11 |
 
 **Gem's decisions, December 23, 2026**
 
 1. **Soft launch (EM-16):** approved.
 2. **Main example (EM-3):** feature a more compelling one. Now EM-18.
 3. **Grouping near-identical products (EM-6):** approved.
-4. **Hosting:** Vercel, later. Build and test on localhost first (EM-17).
+4. **Hosting:** ~~Vercel, later. Build and test on localhost first (EM-17).~~ 🟡 **[EM-30]** Live on Vercel since December 25, 2026. Changes are still tested on localhost before they are pushed.
 
 **Milestone 0 result:** passed. See `atlas/reports/milestone-0.md`.
 
@@ -62,7 +63,7 @@
 
 🟡 **[EM-22]** **The other 42 foods:** hand check done by Claude, details and counts in `atlas/reports/hand-check-42.md`. A person still needs to repeat it before launch.
 
-**Website:** Home, ~~10~~ 52 food pages and About run on localhost. ~~The feedback link (FR-21) waits for the telemetry milestone.~~ 🟡 **[EM-29]** The feedback question and telemetry are built and run on localhost. The Google Sheet is not connected yet.
+**Website:** Home, ~~10~~ 52 food pages and About run on localhost. ~~The feedback link (FR-21) waits for the telemetry milestone.~~ 🟡 **[EM-29]** The feedback question and telemetry are built. ~~The Google Sheet is not connected yet.~~ 🟡 **[EM-30]** The site is live on Vercel and the Google Sheet is connected.
 
 ---
 
@@ -706,7 +707,7 @@ Each milestone must pass before the next starts.
 
 **If Milestone 0 fails:** with 10 to 15 good answers, cut to the foods that work. Below 10, stop and rethink.
 
-> 🟡 **[EM-22]** **Now:** Gem chose to build all 52 foods before launch. Whether the soft launch still starts with 10 foods or uses all 52 is open. The usage tracking and feedback link still come before any launch.
+> 🟡 **[EM-22]** **Now:** Gem chose to build all 52 foods before launch. ~~Whether the soft launch still starts with 10 foods or uses all 52 is open.~~ 🟡 **[EM-30]** The site went live with all 52. The usage tracking and feedback link still come before any launch.
 
 ### 20 test questions
 

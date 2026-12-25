@@ -12,3 +12,9 @@ Runs on Node 22 or later, with no packages to install.
 If a data change alters a test answer on purpose, check the new answers, then run `npm run milestone0 -- --accept`.
 
 Private telemetry, including the trial run: see `telemetry/README.md`.
+
+## The live site
+
+https://food-label-atlas-atlas.vercel.app is built by Vercel from the `main` branch, with this folder as the root directory (settings in `vercel.json`). Every push to `main` updates it. The food data is in `data/`; nothing is fetched from USDA.
+
+Before pushing, run `npm test` and check the site on localhost. For a new USDA release, run steps 1 to 5 above, then push.
