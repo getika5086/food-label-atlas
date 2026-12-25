@@ -1,0 +1,22 @@
+{
+  "name": "food-label-atlas",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "extract": "node build/extract.mjs",
+    "build:data": "node build/clean.mjs",
+    "milestone0": "node build/milestone0.mjs",
+    "findings": "node build/findings.mjs",
+    "site": "node build/site.mjs",
+    "dev": "node build/site.mjs && node build/serve.mjs",
+    "test": "node --test test/*.test.mjs",
+    "telemetry": "node telemetry/dashboard.mjs",
+    "telemetry:excel": "node telemetry/dashboard.mjs excel",
+    "telemetry:init": "node telemetry/dashboard.mjs init",
+    "telemetry:connect": "node telemetry/dashboard.mjs connect"
+  }
+}

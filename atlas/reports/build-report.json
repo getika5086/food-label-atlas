@@ -1,0 +1,654 @@
+{
+  "source": {
+    "source": "FoodData_Central_branded_food_json_2026-10-29.zip",
+    "records": 434001,
+    "oldLabel": 325268,
+    "otherMarket": 0,
+    "discontinued": 792,
+    "missingRequired": 477,
+    "kept": 107464,
+    "unreadable": 0
+  },
+  "afterDuplicates": 90676,
+  "foods": {
+    "granola": {
+      "found": 403,
+      "excluded": {
+        "adds up to too little for a dry food": 27,
+        "calories do not match protein, fat and carbs": 3,
+        "missing protein, fat or carbs": 3
+      },
+      "products": 356,
+      "mainForm": 348,
+      "compressedKB": 34
+    },
+    "cereal": {
+      "found": 1657,
+      "excluded": {
+        "adds up to more than 105 g": 15,
+        "missing protein, fat or carbs": 10,
+        "adds up to too little for a dry food": 47,
+        "sugar or fiber higher than allowed by its total": 1,
+        "ingredients missing, only an allergen warning": 1
+      },
+      "products": 1474,
+      "mainForm": 1024,
+      "compressedKB": 133
+    },
+    "bars": {
+      "found": 1854,
+      "excluded": {
+        "adds up to more than 105 g": 5,
+        "missing protein, fat or carbs": 7,
+        "adds up to too little for a dry food": 25,
+        "calories do not match protein, fat and carbs": 3,
+        "ingredients missing, only an allergen warning": 4
+      },
+      "products": 1678,
+      "mainForm": 1678,
+      "compressedKB": 200
+    },
+    "yogurt": {
+      "found": 1605,
+      "excluded": {
+        "missing protein, fat or carbs": 5,
+        "calories do not match protein, fat and carbs": 9,
+        "sugar or fiber higher than allowed by its total": 7,
+        "too dry for this food": 8
+      },
+      "products": 1483,
+      "mainForm": 1276,
+      "compressedKB": 109
+    },
+    "bread": {
+      "found": 1999,
+      "excluded": {
+        "adds up to too little for a dry food": 31,
+        "missing protein, fat or carbs": 6,
+        "calories do not match protein, fat and carbs": 5,
+        "sugar or fiber higher than allowed by its total": 2,
+        "adds up to more than 105 g": 3
+      },
+      "products": 1829,
+      "mainForm": 736,
+      "compressedKB": 193
+    },
+    "chips": {
+      "found": 2351,
+      "excluded": {
+        "adds up to more than 105 g": 5,
+        "missing protein, fat or carbs": 14,
+        "adds up to too little for a dry food": 55,
+        "sugar or fiber higher than allowed by its total": 4,
+        "calories do not match protein, fat and carbs": 4
+      },
+      "products": 2058,
+      "mainForm": 2058,
+      "compressedKB": 173
+    },
+    "crackers": {
+      "found": 1325,
+      "excluded": {
+        "missing protein, fat or carbs": 4,
+        "adds up to too little for a dry food": 54,
+        "adds up to more than 105 g": 8
+      },
+      "products": 1217,
+      "mainForm": 1172,
+      "compressedKB": 118
+    },
+    "pasta-sauce": {
+      "found": 721,
+      "excluded": {
+        "missing protein, fat or carbs": 3,
+        "sugar or fiber higher than allowed by its total": 4,
+        "calories do not match protein, fat and carbs": 6
+      },
+      "products": 671,
+      "mainForm": 604,
+      "compressedKB": 57
+    },
+    "nut-butter": {
+      "found": 298,
+      "excluded": {
+        "adds up to too little for a dry food": 3,
+        "missing protein, fat or carbs": 3,
+        "adds up to more than 105 g": 1
+      },
+      "products": 275,
+      "mainForm": 206,
+      "compressedKB": 15
+    },
+    "dressing": {
+      "found": 812,
+      "excluded": {
+        "missing protein, fat or carbs": 11,
+        "calories do not match protein, fat and carbs": 7,
+        "sugar or fiber higher than allowed by its total": 1,
+        "adds up to more than 105 g": 1
+      },
+      "products": 764,
+      "mainForm": 764,
+      "compressedKB": 75
+    },
+    "waffles": {
+      "found": 182,
+      "excluded": {
+        "calories do not match protein, fat and carbs": 1
+      },
+      "products": 179,
+      "mainForm": 179,
+      "compressedKB": 21
+    },
+    "breakfast-sandwiches": {
+      "found": 267,
+      "excluded": {
+        "adds up to too little for a dry food": 6
+      },
+      "products": 234,
+      "mainForm": 91,
+      "compressedKB": 52
+    },
+    "jam": {
+      "found": 616,
+      "excluded": {
+        "missing protein, fat or carbs": 7,
+        "adds up to more than 105 g": 1,
+        "calories do not match protein, fat and carbs": 23,
+        "adds up to too little for a dry food": 4,
+        "sugar or fiber higher than allowed by its total": 1
+      },
+      "products": 565,
+      "mainForm": 512,
+      "compressedKB": 29
+    },
+    "syrup": {
+      "found": 248,
+      "excluded": {
+        "adds up to more than 105 g": 1,
+        "missing protein, fat or carbs": 3,
+        "calories do not match protein, fat and carbs": 7,
+        "sugar or fiber higher than allowed by its total": 1
+      },
+      "products": 222,
+      "mainForm": 97,
+      "compressedKB": 13
+    },
+    "cookies": {
+      "found": 2783,
+      "excluded": {
+        "calories do not match protein, fat and carbs": 5,
+        "adds up to too little for a dry food": 37,
+        "missing protein, fat or carbs": 9,
+        "adds up to more than 105 g": 30,
+        "sugar or fiber higher than allowed by its total": 3
+      },
+      "products": 2418,
+      "mainForm": 2418,
+      "compressedKB": 285
+    },
+    "cakes": {
+      "found": 2460,
+      "excluded": {
+        "missing protein, fat or carbs": 21,
+        "calories do not match protein, fat and carbs": 12,
+        "adds up to too little for a dry food": 11,
+        "adds up to more than 105 g": 7,
+        "sugar or fiber higher than allowed by its total": 5
+      },
+      "products": 2176,
+      "mainForm": 2176,
+      "compressedKB": 369
+    },
+    "baking-mixes": {
+      "found": 851,
+      "excluded": {
+        "adds up to too little for a dry food": 28,
+        "calories do not match protein, fat and carbs": 7,
+        "adds up to more than 105 g": 4,
+        "missing protein, fat or carbs": 14,
+        "sugar or fiber higher than allowed by its total": 1
+      },
+      "products": 781,
+      "mainForm": 781,
+      "compressedKB": 85
+    },
+    "dried-fruit": {
+      "found": 1098,
+      "excluded": {
+        "calories do not match protein, fat and carbs": 6,
+        "adds up to more than 105 g": 7,
+        "adds up to too little for a dry food": 11,
+        "missing protein, fat or carbs": 2,
+        "sugar or fiber higher than allowed by its total": 2
+      },
+      "products": 995,
+      "mainForm": 700,
+      "compressedKB": 100
+    },
+    "nuts": {
+      "found": 2752,
+      "excluded": {
+        "calories do not match protein, fat and carbs": 20,
+        "missing protein, fat or carbs": 13,
+        "adds up to more than 105 g": 48,
+        "adds up to too little for a dry food": 39,
+        "sugar or fiber higher than allowed by its total": 10,
+        "ingredients missing, only an allergen warning": 1
+      },
+      "products": 2411,
+      "mainForm": 2195,
+      "compressedKB": 180
+    },
+    "chocolate": {
+      "found": 2956,
+      "excluded": {
+        "missing protein, fat or carbs": 15,
+        "adds up to more than 105 g": 29,
+        "calories do not match protein, fat and carbs": 12,
+        "sugar or fiber higher than allowed by its total": 9,
+        "adds up to too little for a dry food": 35
+      },
+      "products": 2332,
+      "mainForm": 2171,
+      "compressedKB": 247
+    },
+    "candy": {
+      "found": 3469,
+      "excluded": {
+        "adds up to too little for a dry food": 52,
+        "missing protein, fat or carbs": 37,
+        "adds up to more than 105 g": 22,
+        "calories do not match protein, fat and carbs": 34,
+        "sugar or fiber higher than allowed by its total": 15
+      },
+      "products": 2928,
+      "mainForm": 2928,
+      "compressedKB": 259
+    },
+    "ice-cream": {
+      "found": 3043,
+      "excluded": {
+        "sugar or fiber higher than allowed by its total": 9,
+        "measured by volume, not weight": 100,
+        "missing protein, fat or carbs": 32,
+        "adds up to more than 105 g": 2,
+        "adds up to too little for a dry food": 29,
+        "calories do not match protein, fat and carbs": 11
+      },
+      "products": 2774,
+      "mainForm": 1796,
+      "compressedKB": 331
+    },
+    "pudding": {
+      "found": 314,
+      "excluded": {
+        "missing protein, fat or carbs": 4,
+        "calories do not match protein, fat and carbs": 19,
+        "sugar or fiber higher than allowed by its total": 1
+      },
+      "products": 274,
+      "mainForm": 173,
+      "compressedKB": 21
+    },
+    "cheese": {
+      "found": 3356,
+      "excluded": {
+        "missing protein, fat or carbs": 24,
+        "calories do not match protein, fat and carbs": 19,
+        "sugar or fiber higher than allowed by its total": 22,
+        "adds up to more than 105 g": 2,
+        "adds up to too little for a dry food": 3
+      },
+      "products": 3083,
+      "mainForm": 2505,
+      "compressedKB": 190
+    },
+    "plant-milk": {
+      "found": 267,
+      "excluded": {
+        "too dry for this food": 2,
+        "missing protein, fat or carbs": 1
+      },
+      "products": 256,
+      "mainForm": 256,
+      "compressedKB": 18
+    },
+    "milk": {
+      "found": 529,
+      "excluded": {
+        "missing protein, fat or carbs": 3,
+        "too dry for this food": 22,
+        "calories do not match protein, fat and carbs": 1,
+        "sugar or fiber higher than allowed by its total": 1,
+        "adds up to too little for a dry food": 1
+      },
+      "products": 423,
+      "mainForm": 278,
+      "compressedKB": 19
+    },
+    "cream": {
+      "found": 581,
+      "excluded": {
+        "calories do not match protein, fat and carbs": 14,
+        "adds up to more than 105 g": 2,
+        "sugar or fiber higher than allowed by its total": 4
+      },
+      "products": 524,
+      "mainForm": 449,
+      "compressedKB": 31
+    },
+    "iced-tea": {
+      "found": 557,
+      "excluded": {
+        "missing protein, fat or carbs": 5,
+        "calories do not match protein, fat and carbs": 4,
+        "too dry for this food": 5,
+        "sugar or fiber higher than allowed by its total": 1
+      },
+      "products": 469,
+      "mainForm": 396,
+      "compressedKB": 31
+    },
+    "energy-drinks": {
+      "found": 735,
+      "excluded": {
+        "too dry for this food": 36,
+        "adds up to more than 105 g": 1,
+        "missing protein, fat or carbs": 13,
+        "calories do not match protein, fat and carbs": 3
+      },
+      "products": 625,
+      "mainForm": 438,
+      "compressedKB": 58
+    },
+    "juice": {
+      "found": 1989,
+      "excluded": {
+        "too dry for this food": 40,
+        "missing protein, fat or carbs": 16,
+        "calories do not match protein, fat and carbs": 14,
+        "adds up to more than 105 g": 1,
+        "sugar or fiber higher than allowed by its total": 4,
+        "ingredients missing, only an allergen warning": 1
+      },
+      "products": 1777,
+      "mainForm": 1511,
+      "compressedKB": 115
+    },
+    "soda": {
+      "found": 1018,
+      "excluded": {
+        "ingredients missing, only an allergen warning": 7,
+        "missing protein, fat or carbs": 13,
+        "sugar or fiber higher than allowed by its total": 1,
+        "calories do not match protein, fat and carbs": 1
+      },
+      "products": 849,
+      "mainForm": 830,
+      "compressedKB": 43
+    },
+    "drink-mixes": {
+      "found": 1084,
+      "excluded": {
+        "measured by volume, not weight": 62,
+        "missing protein, fat or carbs": 9,
+        "adds up to more than 105 g": 10,
+        "calories do not match protein, fat and carbs": 35,
+        "adds up to too little for a dry food": 21,
+        "sugar or fiber higher than allowed by its total": 1
+      },
+      "products": 867,
+      "mainForm": 530,
+      "compressedKB": 93
+    },
+    "pasta": {
+      "found": 993,
+      "excluded": {
+        "missing protein, fat or carbs": 4,
+        "calories do not match protein, fat and carbs": 7,
+        "adds up to too little for a dry food": 30
+      },
+      "products": 927,
+      "mainForm": 596,
+      "compressedKB": 87
+    },
+    "rice": {
+      "found": 610,
+      "excluded": {
+        "missing protein, fat or carbs": 6,
+        "adds up to more than 105 g": 4,
+        "adds up to too little for a dry food": 4,
+        "sugar or fiber higher than allowed by its total": 3,
+        "calories do not match protein, fat and carbs": 1
+      },
+      "products": 569,
+      "mainForm": 280,
+      "compressedKB": 41
+    },
+    "beans": {
+      "found": 906,
+      "excluded": {
+        "adds up to too little for a dry food": 3,
+        "missing protein, fat or carbs": 3,
+        "adds up to more than 105 g": 1,
+        "sugar or fiber higher than allowed by its total": 4,
+        "calories do not match protein, fat and carbs": 7
+      },
+      "products": 804,
+      "mainForm": 636,
+      "compressedKB": 45
+    },
+    "soup": {
+      "found": 1528,
+      "excluded": {
+        "calories do not match protein, fat and carbs": 14,
+        "missing protein, fat or carbs": 7
+      },
+      "products": 1411,
+      "mainForm": 682,
+      "compressedKB": 173
+    },
+    "canned-vegetables": {
+      "found": 1020,
+      "excluded": {
+        "sugar or fiber higher than allowed by its total": 3,
+        "calories do not match protein, fat and carbs": 9,
+        "missing protein, fat or carbs": 5,
+        "too dry for this food": 1
+      },
+      "products": 931,
+      "mainForm": 633,
+      "compressedKB": 47
+    },
+    "canned-fruit": {
+      "found": 618,
+      "excluded": {
+        "sugar or fiber higher than allowed by its total": 4,
+        "calories do not match protein, fat and carbs": 3,
+        "missing protein, fat or carbs": 4,
+        "too dry for this food": 5
+      },
+      "products": 539,
+      "mainForm": 348,
+      "compressedKB": 27
+    },
+    "canned-seafood": {
+      "found": 494,
+      "excluded": {
+        "missing protein, fat or carbs": 6,
+        "sugar or fiber higher than allowed by its total": 7,
+        "adds up to too little for a dry food": 6,
+        "calories do not match protein, fat and carbs": 2
+      },
+      "products": 431,
+      "mainForm": 406,
+      "compressedKB": 27
+    },
+    "condiments": {
+      "found": 582,
+      "excluded": {
+        "calories do not match protein, fat and carbs": 36,
+        "missing protein, fat or carbs": 12,
+        "adds up to more than 105 g": 1,
+        "ingredients missing, only an allergen warning": 1,
+        "sugar or fiber higher than allowed by its total": 1
+      },
+      "products": 509,
+      "mainForm": 509,
+      "compressedKB": 42
+    },
+    "dips": {
+      "found": 1273,
+      "excluded": {
+        "missing protein, fat or carbs": 12,
+        "sugar or fiber higher than allowed by its total": 6,
+        "calories do not match protein, fat and carbs": 24,
+        "ingredients missing, only an allergen warning": 1
+      },
+      "products": 1171,
+      "mainForm": 1168,
+      "compressedKB": 118
+    },
+    "pickles": {
+      "found": 1357,
+      "excluded": {
+        "calories do not match protein, fat and carbs": 54,
+        "missing protein, fat or carbs": 23,
+        "adds up to more than 105 g": 3,
+        "sugar or fiber higher than allowed by its total": 22,
+        "too dry for this food": 27
+      },
+      "products": 1188,
+      "mainForm": 1055,
+      "compressedKB": 80
+    },
+    "cooking-sauces": {
+      "found": 1418,
+      "excluded": {
+        "missing protein, fat or carbs": 14,
+        "calories do not match protein, fat and carbs": 62,
+        "sugar or fiber higher than allowed by its total": 11,
+        "adds up to more than 105 g": 2,
+        "ingredients missing, only an allergen warning": 3
+      },
+      "products": 1295,
+      "mainForm": 1295,
+      "compressedKB": 128
+    },
+    "seasonings": {
+      "found": 1594,
+      "excluded": {
+        "adds up to more than 105 g": 30,
+        "sugar or fiber higher than allowed by its total": 11,
+        "missing protein, fat or carbs": 13,
+        "calories do not match protein, fat and carbs": 55,
+        "measured by volume, not weight": 12
+      },
+      "products": 1425,
+      "mainForm": 1266,
+      "compressedKB": 105
+    },
+    "oils": {
+      "found": 462,
+      "excluded": {
+        "missing protein, fat or carbs": 7,
+        "adds up to too little for a dry food": 89,
+        "calories do not match protein, fat and carbs": 2,
+        "too little fat to be an oil": 1,
+        "adds up to more than 105 g": 1
+      },
+      "products": 355,
+      "mainForm": 307,
+      "compressedKB": 14
+    },
+    "pizza": {
+      "found": 1021,
+      "excluded": {
+        "missing protein, fat or carbs": 2,
+        "calories do not match protein, fat and carbs": 7,
+        "adds up to too little for a dry food": 7
+      },
+      "products": 976,
+      "mainForm": 976,
+      "compressedKB": 174
+    },
+    "frozen-appetizers": {
+      "found": 1126,
+      "excluded": {
+        "missing protein, fat or carbs": 1,
+        "calories do not match protein, fat and carbs": 8,
+        "sugar or fiber higher than allowed by its total": 3,
+        "adds up to too little for a dry food": 5,
+        "adds up to more than 105 g": 1
+      },
+      "products": 1050,
+      "mainForm": 730,
+      "compressedKB": 196
+    },
+    "frozen-dinners": {
+      "found": 1484,
+      "excluded": {
+        "too dry for this food": 2,
+        "calories do not match protein, fat and carbs": 15,
+        "adds up to too little for a dry food": 3,
+        "sugar or fiber higher than allowed by its total": 4,
+        "adds up to more than 105 g": 1
+      },
+      "products": 1424,
+      "mainForm": 1255,
+      "compressedKB": 278
+    },
+    "frozen-vegetables": {
+      "found": 845,
+      "excluded": {
+        "calories do not match protein, fat and carbs": 14,
+        "missing protein, fat or carbs": 3,
+        "too dry for this food": 4,
+        "sugar or fiber higher than allowed by its total": 1
+      },
+      "products": 791,
+      "mainForm": 554,
+      "compressedKB": 51
+    },
+    "frozen-seafood": {
+      "found": 611,
+      "excluded": {
+        "sugar or fiber higher than allowed by its total": 3,
+        "missing protein, fat or carbs": 4,
+        "calories do not match protein, fat and carbs": 14,
+        "adds up to too little for a dry food": 1,
+        "adds up to more than 105 g": 1
+      },
+      "products": 548,
+      "mainForm": 548,
+      "compressedKB": 50
+    },
+    "deli-meat": {
+      "found": 898,
+      "excluded": {
+        "calories do not match protein, fat and carbs": 6,
+        "missing protein, fat or carbs": 4,
+        "sugar or fiber higher than allowed by its total": 7,
+        "too dry for this food": 1
+      },
+      "products": 822,
+      "mainForm": 780,
+      "compressedKB": 60
+    },
+    "sausages": {
+      "found": 1440,
+      "excluded": {
+        "sugar or fiber higher than allowed by its total": 13,
+        "missing protein, fat or carbs": 6,
+        "adds up to more than 105 g": 1,
+        "calories do not match protein, fat and carbs": 10,
+        "adds up to too little for a dry food": 3,
+        "too dry for this food": 1
+      },
+      "products": 1328,
+      "mainForm": 1277,
+      "compressedKB": 109
+    }
+  }
+}

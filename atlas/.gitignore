@@ -1,0 +1,10 @@
+node_modules/
+.cache/
+.env*
+.DS_Store
+dist/
+# Private telemetry: the read key, the filled-in collector and the data stay on this computer
+telemetry/config.json
+telemetry/collector.private.gs
+telemetry/data/
+.vercel/

@@ -1,0 +1,42 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Telemetry dashboard (localhost:8791)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/atlas/telemetry/dashboard.mjs",
+      "cwd": "${workspaceFolder}/atlas",
+      "console": "integratedTerminal",
+      "serverReadyAction": {
+        "pattern": "(http://localhost:8791)",
+        "uriFormat": "%s",
+        "action": "openExternally"
+      }
+    },
+    {
+      "name": "Food Label Atlas website (localhost:4321)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/atlas/build/serve.mjs",
+      "cwd": "${workspaceFolder}/atlas",
+      "console": "integratedTerminal",
+      "serverReadyAction": {
+        "pattern": "(http://localhost:4321)",
+        "uriFormat": "%s",
+        "action": "openExternally"
+      },
+      "preLaunchTask": "Build website"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Trial run: website and telemetry",
+      "configurations": [
+        "Food Label Atlas website (localhost:4321)",
+        "Telemetry dashboard (localhost:8791)"
+      ],
+      "stopAll": true
+    }
+  ]
+}

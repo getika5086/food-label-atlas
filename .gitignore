@@ -1,0 +1,7 @@
+# The USDA download is 187 MB, over the GitHub limit. Get it from https://fdc.nal.usda.gov/download-datasets
+FoodData_Central_*.zip
+.DS_Store
+.claude/
+.env*
+.vercel/
+node_modules/

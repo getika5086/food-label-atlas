@@ -1,0 +1,498 @@
+{
+ "Granola with oats, walnuts and pumpkin seeds, lowest calories": {
+  "matches": 7,
+  "top": [
+   2662256,
+   2576498,
+   2605892
+  ]
+ },
+ "Granola without coconut": {
+  "matches": 211,
+  "top": [
+   2550511,
+   2601849,
+   2668870
+  ]
+ },
+ "Granola under 10 g sugar": {
+  "matches": 23,
+  "top": [
+   2510661,
+   2638912,
+   2509847
+  ]
+ },
+ "Cereal with the most fiber": {
+  "matches": 1023,
+  "top": [
+   2677189,
+   2777389,
+   2595873
+  ]
+ },
+ "Cereal with no added sugar": {
+  "matches": 65,
+  "top": [
+   2677189,
+   2777389,
+   2509067
+  ]
+ },
+ "Snack bars with most protein and least sugar": {
+  "matches": 1677,
+  "top": [
+   2642900,
+   2641052,
+   2669769
+  ]
+ },
+ "Bars with no chocolate": {
+  "matches": 696,
+  "top": [
+   2653047,
+   2755125,
+   2772865
+  ]
+ },
+ "Yogurt with most protein": {
+  "matches": 1276,
+  "top": [
+   2737553,
+   2737558,
+   2737559
+  ]
+ },
+ "Low sugar yogurt without sucralose or stevia": {
+  "matches": 116,
+  "top": [
+   2620889,
+   2603814,
+   2510486
+  ]
+ },
+ "Strawberry yogurt that lists strawberries": {
+  "matches": 215,
+  "top": [
+   2539302,
+   2595714,
+   2744959
+  ]
+ },
+ "Bread with high fiber and low sodium": {
+  "matches": 82,
+  "top": [
+   2657128,
+   2630774,
+   2678714
+  ]
+ },
+ "Bread without high fructose corn syrup": {
+  "matches": 689,
+  "top": [
+   2602727,
+   2602729,
+   2675911
+  ]
+ },
+ "Potato chips with the fewest ingredients": {
+  "matches": 771,
+  "top": [
+   2500443,
+   2596317,
+   2627195
+  ]
+ },
+ "Chips without sunflower oil": {
+  "matches": 612,
+  "top": [
+   2500573,
+   2558554,
+   2497370
+  ]
+ },
+ "Low sodium crackers": {
+  "matches": 295,
+  "top": [
+   2595677,
+   2657562,
+   2598867
+  ]
+ },
+ "Pasta sauce without onion or garlic": {
+  "matches": 10,
+  "top": [
+   2597217,
+   2671316,
+   2608347
+  ]
+ },
+ "Pasta sauce with no added sugar": {
+  "matches": 320,
+  "top": [
+   2554825,
+   2746908,
+   2597217
+  ]
+ },
+ "Peanut butter with only peanuts": {
+  "matches": 11,
+  "top": [
+   2602237,
+   2602239,
+   2616306
+  ]
+ },
+ "Almond butter without palm oil": {
+  "matches": 30,
+  "top": [
+   2607589,
+   2504868,
+   2577103
+  ]
+ },
+ "Salad dressing with olive oil and low sugar": {
+  "matches": 69,
+  "top": [
+   2501725,
+   2597254,
+   2595148
+  ]
+ },
+ "Waffles with the most protein": {
+  "matches": 112,
+  "top": [
+   2506501,
+   2493339,
+   2606066
+  ]
+ },
+ "Breakfast sandwiches without pork": {
+  "matches": 20,
+  "top": [
+   2603909,
+   2562235,
+   2604712
+  ]
+ },
+ "Jam with no added sugar": {
+  "matches": 5,
+  "top": [
+   2584411,
+   2607473,
+   2607475
+  ]
+ },
+ "Maple syrup with only maple syrup": {
+  "matches": 19,
+  "top": [
+   2507045,
+   2561553,
+   2569646
+  ]
+ },
+ "Peanut butter cookies without palm oil": {
+  "matches": 16,
+  "top": [
+   2511701,
+   2679056,
+   2656065
+  ]
+ },
+ "Muffins with least sugar": {
+  "matches": 186,
+  "top": [
+   2507391,
+   2553149,
+   2603474
+  ]
+ },
+ "Pancake mix with the most fiber": {
+  "matches": 178,
+  "top": [
+   2659834,
+   2604553,
+   2603921
+  ]
+ },
+ "Raisins with only raisins": {
+  "matches": 64,
+  "top": [
+   2676704,
+   2746012,
+   2746013
+  ]
+ },
+ "Popcorn with the fewest ingredients": {
+  "matches": 565,
+  "top": [
+   2636607,
+   2496442,
+   2576761
+  ]
+ },
+ "Dark chocolate without milk": {
+  "matches": 247,
+  "top": [
+   2640516,
+   2510237,
+   2616532
+  ]
+ },
+ "Gummies without artificial colors": {
+  "matches": 52,
+  "top": [
+   2613022,
+   2613024,
+   2612713
+  ]
+ },
+ "Ice cream without carrageenan": {
+  "matches": 656,
+  "top": [
+   2640644,
+   2664552,
+   2664553
+  ]
+ },
+ "Gelatin with least sugar": {
+  "matches": 64,
+  "top": [
+   2595255,
+   2498015,
+   2585809
+  ]
+ },
+ "Cheddar with least sodium": {
+  "matches": 630,
+  "top": [
+   2639507,
+   2597127,
+   2599778
+  ]
+ },
+ "Oat milk with no added sugar": {
+  "matches": 9,
+  "top": [
+   2619092,
+   2643281,
+   2499990
+  ]
+ },
+ "Chocolate milk with least sugar": {
+  "matches": 73,
+  "top": [
+   2651853,
+   2617051,
+   2624340
+  ]
+ },
+ "Coffee creamer with no added sugar": {
+  "matches": 38,
+  "top": [
+   2604013,
+   2604012,
+   2509387
+  ]
+ },
+ "Iced tea without sweeteners": {
+  "matches": 228,
+  "top": [
+   2493814,
+   2493815,
+   2501557
+  ]
+ },
+ "Energy drinks without sucralose": {
+  "matches": 102,
+  "top": [
+   2583152,
+   2583155,
+   2604967
+  ]
+ },
+ "Apple juice with no added sugar": {
+  "matches": 224,
+  "top": [
+   2595482,
+   2623708,
+   2671062
+  ]
+ },
+ "Soda without high fructose corn syrup": {
+  "matches": 457,
+  "top": [
+   2493452,
+   2493704,
+   2493722
+  ]
+ },
+ "Hot chocolate with least sugar": {
+  "matches": 202,
+  "top": [
+   2630999,
+   2740365,
+   2598877
+  ]
+ },
+ "Spaghetti with the most fiber": {
+  "matches": 91,
+  "top": [
+   2607987,
+   2568598,
+   2609055
+  ]
+ },
+ "Rice with only rice": {
+  "matches": 161,
+  "top": [
+   2506528,
+   2508510,
+   2550980
+  ]
+ },
+ "Black beans with least sodium": {
+  "matches": 81,
+  "top": [
+   2553490,
+   2602230,
+   2657102
+  ]
+ },
+ "Cream of mushroom soup": {
+  "matches": 7,
+  "top": [
+   2773667,
+   2651959,
+   2650868
+  ]
+ },
+ "Canned corn without salt": {
+  "matches": 20,
+  "top": [
+   2602398,
+   2495251,
+   2505064
+  ]
+ },
+ "Applesauce with no added sugar": {
+  "matches": 73,
+  "top": [
+   2716152,
+   2722669,
+   2723859
+  ]
+ },
+ "Tuna with only tuna and water": {
+  "matches": 6,
+  "top": [
+   2639234,
+   2581918,
+   2670485
+  ]
+ },
+ "Ketchup without corn syrup": {
+  "matches": 44,
+  "top": [
+   2500098,
+   2623679,
+   2609204
+  ]
+ },
+ "Hummus with olive oil": {
+  "matches": 73,
+  "top": [
+   2587485,
+   2499579,
+   2587486
+  ]
+ },
+ "Pickles without artificial colors": {
+  "matches": 270,
+  "top": [
+   2505801,
+   2559958,
+   2559963
+  ]
+ },
+ "Soy sauce with least sodium": {
+  "matches": 41,
+  "top": [
+   2505738,
+   2505739,
+   2580940
+  ]
+ },
+ "Taco seasoning without MSG": {
+  "matches": 44,
+  "top": [
+   2496014,
+   2620135,
+   2670834
+  ]
+ },
+ "Olive oil with only olive oil": {
+  "matches": 107,
+  "top": [
+   2657913,
+   2493475,
+   2495017
+  ]
+ },
+ "Pizza with pepperoni under 500 mg sodium": {
+  "matches": 112,
+  "top": [
+   2505238,
+   2588003,
+   2746310
+  ]
+ },
+ "Egg rolls with least sodium": {
+  "matches": 33,
+  "top": [
+   2738361,
+   2608059,
+   2628946
+  ]
+ },
+ "Lasagna with the most protein": {
+  "matches": 77,
+  "top": [
+   2666378,
+   2634516,
+   2550585
+  ]
+ },
+ "French fries with least sodium": {
+  "matches": 87,
+  "top": [
+   2495664,
+   2495663,
+   2660373
+  ]
+ },
+ "Shrimp without phosphates": {
+  "matches": 67,
+  "top": [
+   2504712,
+   2508393,
+   2508387
+  ]
+ },
+ "Turkey without nitrites": {
+  "matches": 69,
+  "top": [
+   2614641,
+   2536010,
+   2606606
+  ]
+ },
+ "Bacon with no added sugar": {
+  "matches": 76,
+  "top": [
+   2721044,
+   2595061,
+   2601544
+  ]
+ }
+}
