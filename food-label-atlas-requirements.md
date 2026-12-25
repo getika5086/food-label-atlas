@@ -49,6 +49,7 @@
 | EM-28 | **Added: time on page and scroll depth (`leave`). Events with no visit number keep only the hour** | The first shows whether people read a page. The second stops an unknown word being matched to a visit by its time | 9.2 |
 | EM-29 | **The feedback question (FR-21) is live on localhost** | "Did this answer your question?" appears under filtered results. "Answered" depends on it | FR-21 |
 | EM-30 | **Live on Vercel, with all 52 foods** | Gem's decision, December 25, 2026. The site is at https://food-label-atlas-atlas.vercel.app, built by Vercel from the public GitHub repo. The Google Sheet is connected, and a test visit from the live site reached it. Closes the 10 or 52 foods question in EM-22 | 10, 11 |
+| EM-31 | **Home page says what the site is for and who it is for, and shared links show an image** | Feedback from a visitor, December 25, 2026: the page was not intuitive. New headline "Check the label before you go to the store", a labeled search box with a "Find it" button, a sample answer in place of the jar wall, and three "who it's for" cards. Every page now has one share image, drawn from the data | 7, 10 |
 
 **Gem's decisions, December 23, 2026**
 

@@ -3,6 +3,7 @@ import { cpSync, existsSync, mkdirSync, readdirSync, rmSync, writeFileSync, read
 import { FOODS, FOOD_BY_ID, AISLES } from '../lib/foods.mjs';
 import { CONCEPTS, CONCEPT_BY_ID as C, lists, listsOnly, mayHide } from '../lib/ingredients.mjs';
 import { basePool, quantile, values, per, noAddedSugar, NUTRIENTS } from '../lib/search.mjs';
+import { answer, HEADLINE, SHARE_FACT } from './home.mjs';
 import { jars, boxes, PACKAGE } from '../lib/draw.mjs';
 import { esc, int, amount, brandName, DISCLAIMER, ALLERGY } from '../lib/text.mjs';
 import { load } from './load.mjs';
@@ -20,6 +21,12 @@ const updated = new Date(`${usda}T00:00:00Z`).toLocaleDateString('en-US', { mont
 const collector = new URL('telemetry/endpoint.txt', root), to = existsSync(collector) ? readFileSync(collector, 'utf8').trim() : '';
 const release = createHash('sha1'); for (const d of ['site', 'lib', 'build']) for (const f of readdirSync(new URL(`${d}/`, root)).sort()) if (/\.(?:m?js|css)$/.test(f)) release.update(readFileSync(new URL(`${d}/${f}`, root)));
 const visitsTag = `<meta name="visits" data-to="${esc(to)}" data-site="${release.digest('hex').slice(0, 7)}" data-data="${usda}">`;
+
+// The picture shown when a link is shared. It is made on a Mac by `npm run share`, because Vercel has no browser to draw it.
+const share = readFileSync(new URL('site/share.png', root)); writeFileSync(new URL('share.png', dist), share);
+if (readFileSync(new URL('site/share.txt', root), 'utf8').trim() !== `${HEADLINE.join(' ')}. ${SHARE_FACT}`) throw new Error('The share image is out of date. Run "npm run share".');
+const shareUrl = `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL ?? 'food-label-atlas-atlas.vercel.app'}/share.png?v=${createHash('sha1').update(share).digest('hex').slice(0, 7)}`;
+const shareTags = (title, desc) => `<meta property="og:type" content="website"><meta property="og:site_name" content="Food Label Atlas"><meta property="og:title" content="${esc(title.replace(' | Food Label Atlas', ''))}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${shareUrl}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${esc(`${HEADLINE.join(' ')}. ${SHARE_FACT}`)}"><meta name="twitter:card" content="summary_large_image">`;
 
 const main = id => load(id).filter(p => !p.otherForm), kind = (id, k) => basePool({ food: id, kind: k, filters: [] }, load(id));
 const has = id => p => lists(p, C.get(id)), median = (id, n) => quantile(values(main(id), n), .5);
@@ -46,12 +53,13 @@ const EXAMPLE = { granola: 'granola with walnuts and no coconut', cereal: 'cerea
 
 const page = ({ title, desc, body, script, attrs = '' }) => `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><meta name="referrer" content="origin">
+${shareTags(title, desc)}
 ${visitsTag}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 2l8 8-8 8-8-8z' fill='%23E0B46C'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&amp;family=Inter:wght@400;500;600&amp;display=swap"><link rel="stylesheet" href="/site.css"></head>
 <body${attrs}><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wide"><a class="brand" href="/"><i></i>Food Label Atlas</a><nav aria-label="Main"><a class="nav" href="/about">About the data</a></nav></div></header>
 <main id="main">${body}</main><footer class="site"><div class="wide small"><p>${DISCLAIMER}</p><p>Data updated ${updated}. Source: USDA FoodData Central. Not for allergy or medical decisions.</p></div></footer><script type="module" src="/visits.js"></script>${script ? `<script type="module" src="/${script}"></script>` : ''}</body></html>`;
-const askBox = (label, value, size = '') => `<form id="ask" class="search" role="search"><label class="sr" for="q">${label}</label><input id="q" name="q" autocomplete="off" enterkeyhint="search" maxlength="160" placeholder="${esc(value)}"><button class="btn btn-dark">Ask</button></form><div id="ask-help" hidden aria-live="polite"></div>`;
+const askBox = (label, value, shown = false) => `${shown ? `<label class="ask-label" for="q">${label}</label>` : ''}<form id="ask" class="search" role="search">${shown ? '' : `<label class="sr" for="q">${label}</label>`}<input id="q" name="q" autocomplete="off" enterkeyhint="search" maxlength="160" placeholder="${esc(value)}"><button class="btn btn-dark">Find it</button></form><div id="ask-help" hidden aria-live="polite"></div>`;
 const total = FOODS.reduce((n, f) => n + main(f.id).length, 0);
 const SHORT = { cereal: 'Cereal', bars: 'Bars', chips: 'Chips', 'nut-butter': 'Nut butters', dressing: 'Dressing', waffles: 'Waffles', jam: 'Jam', cakes: 'Cakes', 'dried-fruit': 'Dried fruit', nuts: 'Nuts and popcorn', 'ice-cream': 'Ice cream', pudding: 'Pudding', 'plant-milk': 'Plant milk', cream: 'Creamers', 'energy-drinks': 'Energy drinks', pasta: 'Pasta', 'canned-vegetables': 'Canned vegetables', 'canned-seafood': 'Canned tuna', condiments: 'Ketchup and BBQ', dips: 'Dips', pickles: 'Pickles', oils: 'Oils', 'frozen-seafood': 'Frozen seafood', sausages: 'Sausages and bacon' };
 const placed = AISLES.flatMap(([, ids]) => ids);
@@ -68,10 +76,14 @@ const clean = noSugar.filter(p => !has('added-sugar')(p)), named = ["Rao's", 'Ba
 if (named.length < 3) throw new Error('The home page example needs at least 3 known brands');
 const straw = main('cereal').filter(p => /\bstrawberry\b/i.test(p.name)), noStraw = straw.filter(p => !has('strawberries')(p)).length;
 
-writeFileSync(new URL('index.html', dist), page({ title: 'Food Label Atlas: find food with only the ingredients you want', desc: `Search ${int(total)} packaged foods by the ingredients and nutrition on their labels.`, script: 'home.js', body: `
-<div class="wide hero"><div class="hero-copy"><h1>Find food with <span class="ac">only the ingredients</span> you want</h1><p class="lede">Search ${int(total)} packaged foods by what's on the label.</p>${askBox('Ask about a food', 'pasta sauce with no added sugar')}</div>
-<a class="jarlink" href="/pasta-sauce?noaddedsugar=1">${jars(sauces.length, noSugar.length)}<p><strong>${noSugar.length} of these ${sauces.length} pasta sauces have no added sugar,</strong> including <b>${named.slice(0, -1).map(esc).join(', ')}</b> and <b>${esc(named.at(-1))}</b>.</p><span class="see">See all ${noSugar.length}</span></a></div>
-<section class="band" id="foods"><div class="wide"><h2>Pick something off the shelf</h2>${aisles()}</div></section>
+const example = answer('pasta sauce with no added sugar');
+const WHO = [['Cutting back on sugar', 'Protein bars with no added sugar'], ['Avoiding an ingredient', 'Pasta sauce without onion or garlic'], ['Getting more protein', 'High protein yogurt with no added sugar']];
+const matches = x => `${int(x.n)} of ${int(x.of)} match`;
+writeFileSync(new URL('index.html', dist), page({ title: `Food Label Atlas: ${HEADLINE[0].toLowerCase()} ${HEADLINE[1]}`, desc: `Say what you want in your food, and what you don't. See which of ${int(total)} US grocery products match.`, script: 'home.js', body: `
+<div class="wide hero"><div class="hero-copy"><h1>${HEADLINE[0]} <span class="ac">${HEADLINE[1]}</span></h1><p class="lede">Say what you want in your food, and what you don't. See which of ${int(total)} US grocery products match.</p><div>${askBox('What are you shopping for?', 'pasta sauce with no added sugar', true)}</div></div>
+<a class="sample" href="${example.url}"><span class="small">Example: pasta sauce with no added sugar</span><strong class="num">${matches(example)}</strong>${jars(example.of, example.n, 44)}<span class="brands">${named.slice(0, 3).map(b => `<b>${esc(b)}</b>`).join('')}</span><span class="see">See all ${int(example.n)}</span></a></div>
+<section class="band" id="who"><div class="wide"><h2>Made for people who read ingredient lists</h2><div class="who">${WHO.map(([h, q]) => { const x = answer(q); return `<a href="${x.url}"><h3>${h}</h3><span>${q}</span><b class="num">${matches(x)}</b></a>`; }).join('')}</div></div></section>
+<section class="shelves" id="foods"><div class="wide"><h2>Or browse by aisle</h2>${aisles()}</div></section>
 <section class="panel"><div class="wide"><div><h2>${noStraw} of ${straw.length} strawberry cereals don't list strawberries</h2><p>They have "strawberry" in the name, but not in the ingredients.</p><a class="btn" href="${finding.cereal.url}">See the ${noStraw}</a></div>${boxes(straw.length, noStraw)}</div></section>` }));
 
 const SALTY = new Set(['pasta-sauce', 'chips', 'crackers', 'dressing']);

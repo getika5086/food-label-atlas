@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { collect } from '../telemetry/store.mjs';
 const dist = fileURLToPath(new URL('../dist/', import.meta.url)), port = Number(process.env.PORT ?? 4321);
-const TYPES = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json' };
+const TYPES = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.png': 'image/png' };
 createServer(async (req, res) => {
   // Test visits (?test=on) are saved on this computer, for the private dashboard.
   if (req.method === 'POST' && req.url === '/collect') {

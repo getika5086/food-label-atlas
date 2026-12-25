@@ -18,3 +18,5 @@ Private telemetry, including the trial run: see `telemetry/README.md`.
 https://food-label-atlas-atlas.vercel.app is built by Vercel from the `main` branch, with this folder as the root directory (settings in `vercel.json`). Every push to `main` updates it. The food data is in `data/`; nothing is fetched from USDA.
 
 Before pushing, run `npm test` and check the site on localhost. For a new USDA release, run steps 1 to 5 above, then push.
+
+The picture shown when a link is shared is `site/share.png`. After changing the headline, or if the build says it is out of date, run `npm run share` (needs Google Chrome) and commit the new image.

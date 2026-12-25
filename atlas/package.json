@@ -11,6 +11,7 @@
     "build:data": "node build/clean.mjs",
     "milestone0": "node build/milestone0.mjs",
     "findings": "node build/findings.mjs",
+    "share": "node build/share.mjs",
     "site": "node build/site.mjs",
     "dev": "node build/site.mjs && node build/serve.mjs",
     "test": "node --test test/*.test.mjs",
